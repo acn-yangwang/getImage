@@ -1,0 +1,42 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Download Images & Audio</title>
+  <link rel="stylesheet" href="styles.css">
+  <script src="jszip.min.js"></script>
+  <script src="popup.js" defer></script>
+</head>
+<body>
+  <div class="container">
+    <h1>📥 下载页面资源</h1>
+    <div class="status" id="status">点击按钮开始下载</div>
+    <div class="progress-container" id="progressContainer" style="display: none;">
+      <div class="progress-bar">
+        <div class="progress" id="progress"></div>
+      </div>
+      <span class="progress-text" id="progressText">0%</span>
+    </div>
+    <button id="downloadBtn" class="btn primary">下载图片和音频</button>
+    <div class="settings">
+      <label>
+        <input type="checkbox" id="includeVideo" checked>
+        包含视频
+      </label>
+      <label>
+        <input type="checkbox" id="includeAllImages" checked>
+        包含所有图片（包括背景图）
+      </label>
+      <label>
+        <input type="checkbox" id="enableUpscale">
+        启用图片高清化处理
+      </label>
+    </div>
+    <div class="info">
+      <p>💡 提示：此插件会下载当前页面的所有图片和音频文件，并打包成ZIP文件。</p>
+      <p>🔍 高清化：使用AI技术提升图片分辨率（需要额外处理时间）</p>
+    </div>
+  </div>
+</body>
+</html>
